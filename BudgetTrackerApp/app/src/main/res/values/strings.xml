@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Budget Tracker</string>
+    <string name="budget_overview">Budget Overview</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="recent_expenses">Recent Expenses</string>
+    <string name="no_expenses_yet">No expenses yet. Tap the microphone to add one!</string>
+    <string name="add_expense_voice">Add expense with voice</string>
+    <string name="speak_now">Speak now…</string>
+    <string name="voice_input_hint">Say something like: \"Coffee 5 dollars\" or \"Lunch 20 dollars food\"</string>
+    <string name="expense_added">Expense added successfully</string>
+    <string name="error_processing_voice">Could not understand. Please try again.</string>
+    <string name="permission_required">Microphone permission is required for voice input</string>
+    <string name="settings">Settings</string>
+    <string name="set_budget">Set Budget</string>
+    <string name="daily_limit">Daily Limit</string>
+    <string name="weekly_limit">Weekly Limit</string>
+    <string name="monthly_limit">Monthly Limit</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="budget_warning">Warning: You\'ve spent %1$d%% of your %2$s budget!</string>
+    <string name="budget_exceeded">You\'ve exceeded your %1$s budget!</string>
+</resources>
